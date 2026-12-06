@@ -1,0 +1,55 @@
+body{
+  font-family:'Cairo',sans-serif;
+  background:#fff5f8;
+}
+
+.hero{
+  background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)), url('../images/hero.jpg');
+  background-size:cover;
+  background-position:center top;
+  color:#fff;
+  padding: 140px 20px;
+  text-align:center;
+}
+
+.btn-pink{
+  background:#e83e8c;
+  color:#fff;
+  border-radius:30px;
+  padding:10px 30px;
+  font-weight:700;
+}
+
+.card{
+  border:none;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+.card img{
+  height:280px;
+  object-fit:cover;
+  width:100%;
+}
+.price{
+  color:#e83e8c;
+  font-weight:900;
+  font-size:20px;
+}
+.whatsapp-float{
+position:fixed;
+bottom:20px;
+right:20px;
+width:60px;
+height:60px;
+background:#25D366;
+color:#fff;
+font-size:32px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+text-decoration:none;
+box-shadow:0 4px 15px rgba(0,0,0,.3);
+z-index:1000;
+}
